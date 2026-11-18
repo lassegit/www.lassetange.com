@@ -1,0 +1,49 @@
+# Delaftale 2 – Bilag 2.1: Curriculum vitae
+
+<img src="public/profile-picture-480.jpg" alt="Foto af Lasse Tange" width="120" />
+
+| | |
+| --- | --- |
+| **CV-ID nr.** | [Afklares] |
+| **Navn** | Lasse Tange |
+| **CVR** | 33672403 |
+| **Telefon** | 50 32 22 21 |
+| **Mail** | [contact@lassetange.com](mailto:contact@lassetange.com) |
+| **Fødselsdato** | 13/11/1984 |
+
+## Kort resumé
+
+Lasse Tange er senior full-stack-udvikler og tech lead med over 15 års erfaring med udvikling af digitale løsninger for blandt andet startups og offentlige institutioner. Han arbejder fra arkitektur og brugergrænseflader til API'er, databaser, integrationer, test og udrulning.
+
+Han har erfaring med anvendt AI, herunder LLM-integrationer, RAG, vektorsøgning, promptdesign og evaluering af AI-genereret output. Han har også arbejdet med tilgængelighed og vedligeholdelse på offentlige løsninger samt med teknisk ledelse, kodegennemgang og sparring på tværs af teams. Han kan bidrage med både udvikling og tekniske beslutninger i hele løsningens livscyklus.
+
+Centrale teknologier og metoder omfatter TypeScript, React, Node.js, Python, SQL, REST og GraphQL, Azure, Docker samt test og CI/CD.
+
+## Relevant erhvervserfaring samt projektoversigt
+
+| Periode | Projekt, rolle og bidrag | Kunde |
+| --- | --- | --- |
+| 2022 – 09/2026 [afklares] | **Projekt:** SQLAI.ai<br>**Rolle:** Ledende udvikler for anvendt AI og full-stack<br>**Allokeringsprocent:** 100 %<br>**Resumé:** Medudviklede et AI-drevet værktøj til at generere, forklare, optimere og validere SQL. Arbejdede med RAG, embeddings, vektorsøgning og agentflows. Flyttede servicelaget fra Python/FastAPI til TypeScript/Next.js og byggede evaluering af genereret SQL med pytest og DeepEval. Schema- og query-værktøjer blev eksponeret via Model Context Protocol. Produktet er vokset til over 150.000 brugere og understøtter 30+ databasemotorer.<br>**Anvendte kompetencer:** AI-integration, RAG, promptdesign, AI-evaluering, LangChain, LangGraph, MCP, Python, FastAPI, TypeScript, React, Next.js og PostgreSQL. | SQLAI.ai |
+| 2024 – 05/2026 [afklares] | **Projekt:** Chartmaker.io<br>**Rolle:** Ledende udvikler for anvendt AI og full-stack<br>**Allokeringsprocent:** 100 %<br>**Resumé:** Udviklede et AI-baseret diagramværktøj, der normaliserer data og omsætter beskrivelser i naturligt sprog til interaktive diagrammer. Byggede datanormalisering, diagramgenerering med LLM-API'er, visning og tilpasning, billedeksport og indlejring. Opsatte hosting og udrulning samt integrerede betaling.<br>**Anvendte kompetencer:** Datavisualisering, datanormalisering, AI-integration, LLM-API'er, TypeScript, React, Node.js, udrulning og betalingsintegration. | Chartmaker.io |
+| 2024 – 10/2025 [afklares] | **Projekt:** WebsiteFeedback.ai<br>**Rolle:** Ledende udvikler for anvendt AI og full-stack<br>**Allokeringsprocent:** 100 %<br>**Resumé:** Byggede indhentning og udtræk af sideindhold, en promptbaseret evalueringspipeline, struktureret output og en rapportflade til feedback på websites. Løsningen anvender containeriserede services på Azure og modelkald gennem Azure OpenAI. Implementerede også abonnementer og betaling.<br>**Anvendte kompetencer:** AI-integration, promptdesign, struktureret output, Azure, Azure OpenAI, TypeScript, React, Node.js og containerisering. | WebsiteFeedback.ai |
+| 05/2019 – 11/2020 | **Projekt:** hey.car – digital bilmarkedsplads<br>**Rolle:** Udvikler og tech lead<br>**Allokeringsprocent:** 100 %<br>**Resumé:** Udviklede frontend på bilmarkedspladsen og fik senere ansvar for arkitekturbeslutninger, kodegennemgang, mentoring og frontend-standarder på tværs af teams. Arbejdede med ydeevne, A/B-test og feature flags i en større server-side-renderet React-kodebase og bidrog til lanceringen af direkte onlinesalg af biler.<br>**Anvendte kompetencer:** Teknisk ledelse, softwarearkitektur, React, server-side rendering, Redux, TypeScript, REST-integration, ydeevne, A/B-test og feature flags. | hey.car, via MVPF Global Talent Solutions GmbH |
+| 05/2016 – 04/2018 | **Projekt:** ufm.dk og ministeriets intranet<br>**Rolle:** Freelance full-stack-udvikler<br>**Allokeringsprocent:** 100 %<br>**Resumé:** Genopbyggede og redesignede ufm.dk og designede og udviklede efterfølgende ministeriets intranet. Arbejdede med frontend-arkitektur, portlets og skabeloner, tilgængelighed, browserkompatibilitet, support på ministeriets EU-portal og løbende vedligeholdelse.<br>**Anvendte kompetencer:** Offentlige webløsninger, frontend-arkitektur, tilgængelighed, React, Redux, Python, Flask og MySQL. | Uddannelses- og Forskningsministeriet, via Headnet ApS |
+| 12/2015 – 12/2015 | **Projekt:** nmknafgoerelser.dk – offentlig afgørelsesdatabase<br>**Rolle:** Ledende udvikler<br>**Allokeringsprocent:** 100 %<br>**Resumé:** Var eneste udvikler på nævnets offentlige database over afgørelser. Byggede struktureret søgning i et større korpus med Elasticsearch, en frontend i Backbone mod en Flask-backend og containeriseret udrulning med Docker.<br>**Anvendte kompetencer:** Offentlige dataløsninger, søgning, Elasticsearch, Python, Flask, Backbone og Docker. | Natur- og Miljøklagenævnet, via Headnet ApS |
+
+## Relevant uddannelse, certificeringer og kurser
+
+| Årstal | Uddannelse, certificering eller kursus | Kursussted |
+| --- | --- | --- |
+| 2010 | Erhvervsøkonomi og datalogi | Copenhagen Business School |
+
+## Sprog
+
+- **Modersmål:** Dansk
+- **Sekundære sprog:** Engelsk og tysk – flydende, professionelt niveau
+
+## Andet
+
+- Bosat i København.
+- Udvikler og vedligeholder open source, herunder webframeworket [rshono](https://www.rshono.com). Se også [GitHub](https://github.com/lassegit).
+- [Fuldt CV](https://www.lassetange.com/da/resume) · [LinkedIn](https://www.linkedin.com/in/lassetange)
+
