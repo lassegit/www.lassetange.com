@@ -91,7 +91,7 @@ Intensiver Entwicklungssprint an einer Webanwendung, zu einer kurzen, festen Dea
 
 Das längste meiner Projekte für die dänische öffentliche Hand. Ich habe ufm.dk als Festpreisprojekt neu aufgebaut und gestaltet und anschließend 2017–2018 das neue Intranet des Ministeriums entworfen und umgesetzt.
 
-Laufende Verantwortung für Frontend-Architektur, Portlet- und Template-Entwicklung, Unterstützung des EU-Portals des Ministeriums, Barrierefreiheit und Browser-Kompatibilität auf einer stark frequentierten Behördenseite, dazu zwei Jahre ticketbasierte Wartung.
+Ich habe Drupal-Themes und -Templates gebaut und Inhaltstypen und Views passend zu den redaktionellen Abläufen des Ministeriums eingerichtet, sodass die Redaktion ohne einen Entwickler veröffentlichen konnte. Darüber hinaus übernahm ich weitere Drupal-Entwicklungsaufgaben nach Bedarf und gab technisches Wissen zu Entwicklung und Drupal weiter.
 
 ## Autobranchen Danmark {#autobranchen}
 
@@ -113,9 +113,7 @@ Gestaltung und Frontend für NB-ECEC, die nordische Forschungsdatenbank zu früh
 
 ## Dänische Behörde für Soziales {#socialstyrelsen}
 
-### Freiberuflicher Frontend-Entwickler
-
-Das Frontend für das Intranet der Behörde als Festpreisprojekt, dazu anschließende Entwicklung an ihrem Fachforum.
+Das Intranet lief auf Drupal. Ich verantwortete Theme, Templates, Inhaltstypen und Views für die Redaktionsseiten und übernahm nach Bedarf weitere Drupal-Aufgaben.
 
 ## Forsk.dk {#forsk}
 

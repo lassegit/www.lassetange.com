@@ -279,17 +279,16 @@
       "location": "Copenhagen, Denmark",
       "startDate": "2016-05",
       "endDate": "2018-04",
-      "summary": "The longest-running of my Danish public-sector engagements, delivered via the agency Headnet ApS. Rebuilt and redesigned ufm.dk as a fixed-price project, then designed and built the ministry's new intranet across 2017-2018. Ongoing responsibility for frontend architecture, portlet and template work, EU-portal support, accessibility and cross-browser compatibility on a high-traffic government site. Key technologies: React, Redux, Flask, Python, MySQL.",
+      "summary": "The longest-running of my Danish public-sector engagements, delivered via the agency Headnet ApS. Rebuilt and redesigned ufm.dk as a fixed-price project, then designed and built the ministry's new intranet across 2017-2018. I built the Drupal themes, templates, content types and views around the ministry's editorial workflows. I also handled other Drupal development tasks as needed. Key technologies: Drupal, React, Redux, Flask, Python, MySQL.",
       "highlights": [
         "Rebuilt and redesigned ufm.dk as a fixed-price project",
         "Designed and built the ministry's new intranet across 2017-2018",
-        "Owned frontend architecture, portlet and template development",
-        "Delivered accessibility and cross-browser compatibility on a high-traffic public site",
-        "Provided development support for the ministry's EU portal",
-        "Handled ongoing ticket-based maintenance and bug fixing over a two-year period"
+        "Built the Drupal themes, templates, content types and views behind both sites",
+        "Handled other Drupal development tasks as needed"
       ],
       "keywords": [
         "Frontend",
+        "Drupal",
         "React",
         "Redux",
         "Flask",
@@ -375,12 +374,14 @@
       "location": "Copenhagen, Denmark",
       "startDate": "2017-06",
       "endDate": "2017-08",
-      "summary": "Built the front end for the agency's intranet as a fixed-price project via Headnet ApS, plus follow-up work on its practitioner forum.",
+      "summary": "Built the front end for the agency's intranet as a fixed-price project via Headnet ApS, plus follow-up work on its practitioner forum. The intranet ran on Drupal, with the theme, templates and the content types and views behind its editorial pages. I also handled other Drupal development tasks as needed. Key technologies: Drupal, PHP, JavaScript, responsive design.",
       "highlights": [
         "Built the front end for the agency's intranet as a fixed-price project",
-        "Delivered follow-up development on its practitioner forum"
+        "Built the Drupal theme, templates, content types and views behind the intranet",
+        "Delivered follow-up development on its practitioner forum",
+        "Handled other Drupal development tasks as needed"
       ],
-      "keywords": ["Frontend", "Intranet", "PHP", "JavaScript", "Responsive Design", "Public Sector"]
+      "keywords": ["Frontend", "Drupal", "Intranet", "PHP", "JavaScript", "Responsive Design", "Public Sector"]
     },
     {
       "name": "Forsk.dk",

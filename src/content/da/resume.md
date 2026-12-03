@@ -91,7 +91,7 @@ Intensivt udviklingsforløb på en webapplikation, med kort og fast deadline.
 
 Den længstvarende af mine opgaver for den danske offentlige sektor. Jeg genopbyggede og redesignede ufm.dk som fastprisprojekt og designede derefter ministeriets nye intranet i 2017–2018.
 
-Løbende ansvar for frontend-arkitektur, portlet- og skabelonudvikling, support på ministeriets EU-portal, tilgængelighed og browserkompatibilitet på et offentligt site med høj trafik samt to års sagsbaseret vedligeholdelse.
+Jeg byggede Drupal-temaer og skabeloner, satte indholdstyper og views op efter ministeriets redaktionelle arbejdsgange, så redaktørerne kunne publicere uden at en udvikler skulle ind over. Derudover løste jeg andre Drupal-udviklingsopgaver efter behov og bistod med teknisk viden om udvikling og Drupal.
 
 ## Autobranchen Danmark {#autobranchen}
 
@@ -113,9 +113,7 @@ Design og frontend på NB-ECEC, den nordiske forskningsdatabase om dagtilbud og 
 
 ## Socialstyrelsen {#socialstyrelsen}
 
-### Freelance frontend-udvikler
-
-Frontend på styrelsens intranet som fastprisprojekt, samt efterfølgende udvikling på styrelsens fagforum.
+Intranettet kørte på Drupal. Jeg leverede tema, skabeloner, indholdstyper og views til de redaktionelle sider og håndterede efter behov andre Drupal-opgaver.
 
 ## Forsk.dk {#forsk}
 

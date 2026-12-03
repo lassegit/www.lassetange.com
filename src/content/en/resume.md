@@ -91,7 +91,7 @@ An intensive delivery sprint on a web application, worked to a short, fixed dead
 
 The longest-running of my Danish public-sector engagements. I rebuilt and redesigned ufm.dk as a fixed-price project, then designed and built the ministry's new intranet across 2017–2018.
 
-Ongoing responsibility for front-end architecture, portlet and template development, support for the ministry's EU portal, accessibility and cross-browser compatibility on a high-traffic government site — plus two years of ticket-based maintenance.
+I built the Drupal themes and templates, and set up content types and views around the ministry's editorial workflows, so editors could publish without a developer in the loop. I also handled other Drupal development tasks as needed and advised on technical development and Drupal questions.
 
 ## Autobranchen Danmark {#autobranchen}
 
@@ -113,9 +113,7 @@ Design and front end for NB-ECEC, the Nordic research database on early childhoo
 
 ## Danish National Board of Social Services {#socialstyrelsen}
 
-### Freelance front-end developer
-
-The front end for the agency's intranet as a fixed-price project, plus follow-up development on its practitioner forum.
+The intranet ran on Drupal. I delivered the theme, templates, content types and views behind the editorial pages, and handled other Drupal tasks as needed.
 
 ## Forsk.dk {#forsk}
 

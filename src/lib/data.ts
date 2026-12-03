@@ -228,7 +228,7 @@ export const CLIENT_WORK: readonly Engagement[] = [
     start: '2016-05',
     end: '2018-04',
     place: 'copenhagen',
-    stack: ['React', 'Redux', 'Flask', 'Python', 'MySQL', 'Accessibility'],
+    stack: ['Drupal', 'React', 'Redux', 'Flask', 'Python', 'MySQL', 'Accessibility'],
   },
   {
     id: 'autobranchen',
@@ -260,7 +260,7 @@ export const CLIENT_WORK: readonly Engagement[] = [
     start: '2017-06',
     end: '2017-08',
     place: 'copenhagen',
-    stack: ['PHP', 'JavaScript', 'Responsive design'],
+    stack: ['Drupal', 'PHP', 'JavaScript', 'Responsive design'],
   },
   {
     id: 'forsk',
