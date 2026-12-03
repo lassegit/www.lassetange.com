@@ -3,7 +3,7 @@
  *
  * Facebook and LinkedIn do not render an arbitrary image: they lay a link preview out at 1.91:1 and
  * want at least 1200px of width for the large format, and their image pipelines only reliably accept
- * a baseline, three-channel sRGB JPEG. The portrait in `public/profile-picture.jpg` is a 2:3
+ * a baseline, three-channel sRGB JPEG. The portrait in `public/profile-picture.jpg` is a square
  * photograph and none of those things, so rather than hand it over and hope, a card is composed
  * around it: the same round photo the site uses, the name, and the tagline in the reader's language.
  *
